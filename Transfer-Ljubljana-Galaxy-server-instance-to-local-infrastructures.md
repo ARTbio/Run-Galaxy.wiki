@@ -15,6 +15,7 @@ Pay also extra-attention to the port export command so that to adapt it to your 
 - Stop and delete the container after checking its name with `docker ps` command
 ```
 docker stop <container_name> && docker rm <container name>
+```
 
 - upload the 25 Gb archive ljubljana_pigz.tar.gz within the `/lubiana` folder
 ```
