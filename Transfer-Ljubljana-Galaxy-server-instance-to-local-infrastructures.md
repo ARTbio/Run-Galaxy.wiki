@@ -37,7 +37,7 @@ docker run -d --privileged=true -p 80:80 -p 21:21 -e NAT_MASQUERADE=true -v /tmp
 
 ### If everything was ok, you should now be able to access your instance and find all tools, data-libraries, histories and users.
 
-To access the instance as an admin, in admin@galaxy.org:admin
+To access the instance as an admin, use `admin@galaxy.org:admin` credentials
 
 ### Bonus:
 In this docker container, all galaxy related services are controlled by the service manager `supervisor`
