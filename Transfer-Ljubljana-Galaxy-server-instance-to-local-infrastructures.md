@@ -9,6 +9,7 @@ docker pull artbio/galaxykickstart:xenial
 docker run -d --privileged=true -p 80:80 -p 21:21 -e NAT_MASQUERADE=true -v /tmp/:/tmp/ -v /lubiana:/export artbio/galaxykickstart:xenial
 ```
 Note that an exported folder /lubiana will be created. This can be adapted to your needs / configuration
+Pay also extra-attention to the port export command so that to adapt it to your infrastructure and firewall. (I have noticed that your galaxy instances were running on exotic ports, this is where you can tune -p 61257:80 for instance.
 
 - Stop and delete the container after checking its name with `docker ps` command
 ```
